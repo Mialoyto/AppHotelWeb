@@ -1,0 +1,9 @@
+
+RewriteEngine On
+RewriteBase /practica-php/hotel/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+ErrorDocument 404 /practica-php/hotel/errors/404.php
+ErrorDocument 500 /practica-php/hotel/errors/500.php
